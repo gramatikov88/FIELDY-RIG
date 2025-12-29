@@ -1,0 +1,7 @@
+{
+  "name": "K5 Bass Simulator",
+  "description": "Real-time audio processor simulating the Ibanez K5 bass guitar and high-gain amplifiers.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
